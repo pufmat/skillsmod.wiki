@@ -1,4 +1,4 @@
-This config is used to define connections between skills and.
+This config is used to define connections between skills.
 
 ## JSON structure
 
