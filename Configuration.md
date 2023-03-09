@@ -1,12 +1,10 @@
-# Configuration
-
 ## Configuration files
 
-- `category.json` - Read more: LINK
-- `definitions.json` - Read more: LINK
-- `skills.json` - Read more: LINK
-- `connections.json` - Read more: LINK
-- `experience.json` - Read more: LINK
+- [`category.json`](https://github.com/pufmat/skillsmod/wiki/Category-Configuration)
+- [`definitions.json`](https://github.com/pufmat/skillsmod/wiki/Definitions-Configuration)
+- [`skills.json`](https://github.com/pufmat/skillsmod/wiki/Skills-Configuration)
+- [`connections.json`](https://github.com/pufmat/skillsmod/wiki/Connections-Configuration)
+- [`experience.json`](https://github.com/pufmat/skillsmod/wiki/Experience-Configuration)
 
 ## JSON structures
 
