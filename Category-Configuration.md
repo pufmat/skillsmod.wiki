@@ -1,5 +1,3 @@
-# Category Configuration
-
 This config is used to define general properties for category.
 
 ## JSON structure
