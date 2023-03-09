@@ -1,0 +1,1 @@
+[Configuration](https://github.com/pufmat/skillsmod/wiki/Configuration)
