@@ -41,10 +41,6 @@ Builtin experience sources:
 			"data": {
 				"modifiers": [
 					{
-						"type": "multiply",
-						"data": {
-							"value": 2.5
-						},
 						"conditions": [
 							{
 								"type": "entity",
@@ -52,7 +48,11 @@ Builtin experience sources:
 									"entity": "pig"
 								}
 							}
-						]
+						],
+						"type": "multiply",
+						"data": {
+							"value": 2.5
+						}
 					}
 				],
 				"anti_farming": {
@@ -67,16 +67,14 @@ Builtin experience sources:
 			"data": {
 				"modifiers": [
 					{
-						"when": [],
-						"then": {
-							"type": "fixed",
-							"data": {
-								"value": 1
-							}
+						"conditions": [],
+						"type": "fixed",
+						"data": {
+							"value": 1
 						}
 					},
 					{
-						"when": [
+						"conditions": [
 							{
 								"type": "block",
 								"data": {
@@ -84,11 +82,9 @@ Builtin experience sources:
 								}
 							}
 						],
-						"then": {
-							"type": "addition",
-							"data": {
-								"value": 3
-							}
+						"type": "addition",
+						"data": {
+							"value": 3
 						}
 					},
 				]
