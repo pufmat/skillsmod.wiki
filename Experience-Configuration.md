@@ -21,7 +21,7 @@ Experience sources can be added by addons.
 
 Builtin experience sources:
 - [`kill_entity`](https://github.com/pufmat/skillsmod/wiki/Kill-Entity-Configuration)
-- [`mine_block`](https://github.com/pufmat/skillsmod/wiki/Mine_Block-Configuration)
+- [`mine_block`](https://github.com/pufmat/skillsmod/wiki/Mine-Block-Configuration)
 
 ## Example
 
@@ -41,9 +41,9 @@ Builtin experience sources:
 			"data": {
 				"modifiers": [
 					{
-						"type": "multiplier",
+						"type": "multiply",
 						"data": {
-							"multiplier": 2.5
+							"value": 2.5
 						},
 						"conditions": [
 							{
@@ -69,9 +69,9 @@ Builtin experience sources:
 					{
 						"when": [],
 						"then": {
-							"type": "constant",
+							"type": "fixed",
 							"data": {
-								"constant": 1
+								"value": 1
 							}
 						}
 					},
@@ -85,9 +85,9 @@ Builtin experience sources:
 							}
 						],
 						"then": {
-							"type": "multiplier",
+							"type": "addition",
 							"data": {
-								"multiplier": 3
+								"value": 3
 							}
 						}
 					},
