@@ -4,4 +4,4 @@ You are not allowed to redistribute (rehost/reupload) this mod.
 
 The code in under All Rights Reserved. 
 
-Resources (configuration and translations files) are under the MIT License.
+Resources (configuration and translation files) are under the MIT License.
