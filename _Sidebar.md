@@ -3,7 +3,7 @@ Pufferfish's Skills
 * [Editor](https://github.com/pufmat/skillsmod/wiki/Editor)
 
 Configuration
-* [Structure](https://github.com/pufmat/skillsmod/wiki/Configuration)
+* [Structure](https://github.com/pufmat/skillsmod/wiki/Configuration-Structure)
 * [Mod](https://github.com/pufmat/skillsmod/wiki/Mod-Configuration)
 * [Categories](https://github.com/pufmat/skillsmod/wiki/Categories-Configuration)
   * [Category](https://github.com/pufmat/skillsmod/wiki/Category-Configuration)
