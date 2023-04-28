@@ -4,7 +4,7 @@ Pufferfish's Skills
 
 Configuration
 * Migrate Configuration
-  * [To version 1](https://github.com/pufmat/skillsmod/wiki/Migrate-Configuration-To-Version-1)
+  * [Migrate to version 1](https://github.com/pufmat/skillsmod/wiki/Migrate-Configuration-To-Version-1)
 * [Configuration Structure](https://github.com/pufmat/skillsmod/wiki/Configuration-Structure)
 * [Mod Configuration<br>(`config.json`)](https://github.com/pufmat/skillsmod/wiki/Mod-Configuration)
 * [Categories Configuration](https://github.com/pufmat/skillsmod/wiki/Categories-Configuration)
