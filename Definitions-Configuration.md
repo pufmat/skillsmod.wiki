@@ -15,6 +15,7 @@ An object of `definition` objects, where each key is a definition id.
 |`frame`|A string. Defines the type of skill frame. Is the same as advancement frame.|
 |`icon`|An `icon` object. Defines the icon.|
 |`rewards`|An array of `reward`. Defines rewards applied after the skill in unlocked.|
+|`cost`|An integer. Describes how many points are required to unlock this skill. This property is optional, default value is `1`.|
 
 ### `reward` object:
 
