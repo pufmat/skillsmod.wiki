@@ -1,5 +1,7 @@
 This config is used to define connections between skills.
 
+It is recommended not to edit this file by hand. Use [editor](https://github.com/pufmat/skillsmod/wiki/Editor) instead.
+
 ## JSON structure
 
 ### Root array
