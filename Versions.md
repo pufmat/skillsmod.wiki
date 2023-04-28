@@ -1,7 +1,7 @@
-Mod's version is described by X.Y.Z
+Mod's version is described by `X.Y.Z`
 
-X - Incremented when major change is made
+`X` - Incremented when major change is made
 
-Y - Incremented when a regular change is made without breaking config 
+`Y` - Incremented when a regular change is made without breaking config 
 
-Z - Incremented when fixing a bug for a specific game version or mod loader version
+`Z` - Incremented when fixing a bug for a specific game version or mod loader version
