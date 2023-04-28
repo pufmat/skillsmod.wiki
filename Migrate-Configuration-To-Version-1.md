@@ -1,6 +1,6 @@
 # New configuration
 
-This update mostly changes experience source configuration. They now use expressions to calculate experience based on conditions and parameters. Read more [here.](https://github.com/pufmat/skillsmod/wiki/Experience-Configuration#experience-sources)
+This update mostly changes experience source configuration. It now uses expressions to calculate experience based on conditions and parameters. Read more [here.](https://github.com/pufmat/skillsmod/wiki/Experience-Configuration#experience-sources)
 
 # Migration
 
