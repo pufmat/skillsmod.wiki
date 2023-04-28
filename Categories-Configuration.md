@@ -1,4 +1,4 @@
-## Each category has following configuration files
+Each category has following configuration files:
 
 - [`category.json`](https://github.com/pufmat/skillsmod/wiki/Category-Configuration)
 - [`definitions.json`](https://github.com/pufmat/skillsmod/wiki/Definitions-Configuration)
