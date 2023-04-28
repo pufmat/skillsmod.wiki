@@ -28,6 +28,6 @@ An object of `definition` objects, where each key is a definition id.
 
 |Property|Description|
 |-|-|
-|`attribute`|A string. An attribute id.`|
-|`value`|An integer. Defines attribute modifier value.`|
-|`operation`|An integer. Defines attribute modifier operation.`|
+|`attribute`|A string. An attribute id.|
+|`value`|An integer. Defines attribute modifier value.|
+|`operation`|An integer. Defines attribute modifier operation.|
