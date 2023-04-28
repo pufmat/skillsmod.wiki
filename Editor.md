@@ -1,3 +1,5 @@
+![editor](https://user-images.githubusercontent.com/82769502/235147971-b7dd5a25-a1f2-46eb-b6ae-77c06ed3a71d.png)
+
 Pufferfish's Skills mod has a dedicated tool to edit skills, it can be found [here](https://puffish.net/skillsmod/editor/)
 
 To start using editor you need to import config files.
