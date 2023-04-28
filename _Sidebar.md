@@ -1,3 +1,4 @@
+Pufferfish's Skills
 * [Home](https://github.com/pufmat/skillsmod/wiki)
 * [Editor](https://github.com/pufmat/skillsmod/wiki/Editor)
 
