@@ -3,8 +3,8 @@ Pufferfish's Skills
 * [Editor](https://github.com/pufmat/skillsmod/wiki/Editor)
 
 Configuration
-* Update Configuration
-  * [Update to version 1](https://github.com/pufmat/skillsmod/wiki/Update-Configuration-To-Version-1)
+* Migrate Configuration
+  * [Migrate to version 1](https://github.com/pufmat/skillsmod/wiki/Migrate-Configuration-To-Version-1)
 * [Configuration Structure](https://github.com/pufmat/skillsmod/wiki/Configuration-Structure)
 * [Mod Configuration](https://github.com/pufmat/skillsmod/wiki/Mod-Configuration)
 * [Categories Configuration](https://github.com/pufmat/skillsmod/wiki/Categories-Configuration)
