@@ -43,7 +43,6 @@ After (using values):
 			193,
 			200
 		]
-		}
 	}
 }
 ```
