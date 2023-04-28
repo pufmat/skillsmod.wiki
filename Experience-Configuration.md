@@ -1,3 +1,7 @@
+This config is used to define experience behavior. 
+
+This is probably the most complex part of configuration.
+
 ## JSON structure
 
 ### Root object
