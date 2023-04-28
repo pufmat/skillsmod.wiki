@@ -2,7 +2,7 @@ This config is used to create skill definitions to use them as templates in skil
 
 ## Example
 
-The following definition describes a skill that after unlocking gives a player one more hearth (2 health points)
+The following definition describes a skill that after unlocking gives a player one more hearth (2 health points).
 
 ```json
 {
