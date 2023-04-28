@@ -4,6 +4,61 @@ This update mostly changes experience source configuration. It now uses expressi
 
 # Migration
 
+## Experience per level
+
+Before:
+
+```json
+"experience_per_level": [
+	10,
+	11,
+	13,
+	15,
+	17,
+	...
+	173,
+	179,
+	186,
+	193,
+	200
+]
+```
+
+After (using values):
+
+```json
+"experience_per_level": {
+	"type": "values",
+	"data": {
+		"values": [
+			10,
+			11,
+			13,
+			15,
+			17,
+			...
+			173,
+			179,
+			186,
+			193,
+			200
+		]
+		}
+	}
+}
+```
+
+After (using expression):
+
+```json
+"experience_per_level": {
+	"type": "expression",
+	"data": {
+		"expression": "min(level ^ 1.432 + 10, 200)"
+	}
+}
+```
+
 ## Experience Source
 
 Before:
