@@ -25,9 +25,14 @@ After:
 {
 	"type": "puffish_skills:kill_entity",
 	"data": {
+		"parameters": {
+			"dropped_xp": {
+				"type": "entity_dropped_experience"
+			}
+		},
 		"experience": [
 			{
-				"expression": "entity_dropped_experience"
+				"expression": "dropped_xp"
 			}
 		],
 		"anti_farming": {
