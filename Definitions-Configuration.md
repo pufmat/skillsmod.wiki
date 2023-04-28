@@ -1,5 +1,35 @@
 This config is used to create skill definitions to use them as templates in skills config.
 
+## Example
+
+The following definition describes a skill that after unlocking gives a player one more hearth (2 health points)
+
+```json
+{
+	...
+	"health+2": {
+		"title": "+1 Heart",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "health_boost"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	}
+	...
+}
+```
+
 ## JSON structure:
 
 ### Root object:
