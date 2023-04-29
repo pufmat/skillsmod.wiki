@@ -1,3 +1,7 @@
+Kill Entity Experience Source gives experience when player kills entity. 
+
+This [Experience Source](Experience-Source) uses [Experience Source Calculations](Experience-Source-Calculations).
+
 ## Example
 
 The following experience calculates experience based on both experience dropped by the killed entity, and it's max health. This experience source is also limited to maximum 15 kills during the time of 300 seconds.
