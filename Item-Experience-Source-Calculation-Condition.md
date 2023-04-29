@@ -1,10 +1,10 @@
 ## Example
 
-The following condition is true if the item is `wooden_sword`.
+The following condition is true if the item is `minecraft:wooden_sword`.
 
 ```json
 {
-	"item": "wooden_sword"
+	"item": "minecraft:wooden_sword"
 }
 ```
 
