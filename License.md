@@ -9,7 +9,7 @@ Resources (configuration, translations, wiki pages) are under the MIT License.
 ***
 
 Contributors:
-- XxZenk0
+- XxZenk0 - Russian translation
 
 ***
 
