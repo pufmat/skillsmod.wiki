@@ -39,8 +39,8 @@ The following experience calculates experience based on both experience dropped 
 This experience source uses calculations. Read more about them [here](Experience-Source-Calculations).
 
 Allowed conditions:
-- `block` as [Block](Block-Experience-Source-Calculation-Condition)
-- `block_tag` as [Block Tag](Block-Experience-Source-Calculation-Condition)
+- `entity` as [Entity](Entity-Experience-Source-Calculation-Condition)
+- `entity_tag` as [Entity Tag](Entity-Tag-Experience-Source-Calculation-Condition)
 - `weapon` as [Item](Item-Experience-Source-Calculation-Condition)
 - `weapon_tag` as [Item Tag](Item-Experience-Source-Calculation-Condition)
 
