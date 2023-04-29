@@ -24,6 +24,8 @@ Configuration
       * [Item Tag](wiki/Item-Tag-Experience-Source-Calculation-Condition)
       * [Block](wiki/Block-Experience-Source-Calculation-Condition)
       * [Block Tag](wiki/Block-Tag-Experience-Source-Calculation-Condition)
+      * [Entity](wiki/Entity-Experience-Source-Calculation-Condition)
+      * [Entity Tag](wiki/Entity-Tag-Experience-Source-Calculation-Condition)
     * Parameters
       * [Player Effect](wiki/Player-Effect-Experience-Source-Calculation-Parameter)
   * [Mine Block](wiki/Mine-Block-Experience-Source)
