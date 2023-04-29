@@ -18,9 +18,9 @@ Configuration
 * Rewards
   * [Attribute](https://github.com/pufmat/skillsmod/wiki/Attribute-Reward)
 * Experience Sources
-  * (Calculations)[https://github.com/pufmat/skillsmod/wiki/Experience-Source-Calculations]
-    * (Conditions)[https://github.com/pufmat/skillsmod/wiki/Experience-Source-Conditions]
-    * (Parameters)[https://github.com/pufmat/skillsmod/wiki/Experience-Source-Parameters]
+  * [Calculations](https://github.com/pufmat/skillsmod/wiki/Experience-Source-Calculations)
+    * [Conditions](https://github.com/pufmat/skillsmod/wiki/Experience-Source-Conditions)
+    * [Parameters](https://github.com/pufmat/skillsmod/wiki/Experience-Source-Parameters)
   * [Mine Block](https://github.com/pufmat/skillsmod/wiki/Mine-Block-Experience-Source)
   * [Kill Entity](https://github.com/pufmat/skillsmod/wiki/Kill-Entity-Experience-Source)
   * [Craft Item](https://github.com/pufmat/skillsmod/wiki/Craft-Item-Experience-Source)
