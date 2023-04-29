@@ -30,7 +30,7 @@ The following experience calculates experience based on both experience dropped 
 
 ## JSON Structure:
 
-### `source_data` object when `type` is `mine_block`:
+### `source_data` object when `type` is `kill_entity`:
 
 |Property|Description|
 |-|-|
