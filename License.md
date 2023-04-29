@@ -8,6 +8,11 @@ Resources (configuration and translation files) are under the MIT License.
 
 ***
 
+Contributors:
+- XxZenk0
+
+***
+
 MIT License
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
