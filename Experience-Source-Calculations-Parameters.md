@@ -1,1 +1,0 @@
-There are a few built-in Experience Source Calculations Parameters that are reused across various Experience Source Calculations.
