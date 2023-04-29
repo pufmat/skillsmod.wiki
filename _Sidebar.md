@@ -19,8 +19,13 @@ Configuration
   * [Attribute](wiki/Attribute-Reward)
 * Experience Sources
   * [Calculations](wiki/Experience-Source-Calculations)
-    * [Conditions](wiki/Experience-Source-Calculations-Conditions)
-    * [Parameters](wiki/Experience-Source-Calculations-Parameters)
+    * Conditions
+      * [Item](wiki/Item-Experience-Source-Calculation-Condition)
+      * [Item Tag](wiki/Item-Tag-Experience-Source-Calculation-Condition)
+      * [Block](wiki/Block-Experience-Source-Calculation-Condition)
+      * [Block Tag](wiki/Block-Tag-Experience-Source-Calculation-Condition)
+    * Parameters
+      * [Player Effect](wiki/Player-Effect-Experience-Source-Calculation-Parameter)
   * [Mine Block](wiki/Mine-Block-Experience-Source)
   * [Kill Entity](wiki/Kill-Entity-Experience-Source)
   * [Craft Item](wiki/Craft-Item-Experience-Source)
