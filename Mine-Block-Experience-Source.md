@@ -31,8 +31,8 @@ The following experience source gives a player 1 experience when stone is mined.
 This experience source uses calculations. Read more about them [here](Experience-Source-Calculations).
 
 Allowed conditions:
-- `block`
-- `block_tag`
+- `block` as [Block](Block-Experience-Source-Calculation-Condition)
+- `block_tag` as [Block Tag](Block-Experience-Source-Calculation-Condition)
 
 Allowed parameters:
-- `player_effect`
+- `player_effect` as [Player Effect](Player-Effect-Experience-Source-Calculation-Parameter)
