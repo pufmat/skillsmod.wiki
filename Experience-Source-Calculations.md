@@ -1,6 +1,8 @@
-Experience Source Calculations are used to calculate experience based on various conditions and parameters. They use expressions, you can read more about them [here](https://github.com/pufmat/skillsmod/wiki/Expressions).
+Experience Source Calculations are used to calculate experience based on various conditions and parameters. This is based on expressions, you can read more about them [here](https://github.com/pufmat/skillsmod/wiki/Expressions).
 
-There are a few built-in Conditions and Parameters that are reused across various Calculations.
+Experience Source Calculations for example allow creating Experience Source that gives experience when player mines a specific block, or calculate experience based on the health of the killed monster.
+
+There are a few built-in conditions and parameters that are reused across various Calculations.
 
 ## Json Structure
 
