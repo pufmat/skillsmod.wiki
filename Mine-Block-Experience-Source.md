@@ -1,4 +1,3 @@
-# Mine Block Experience Source
 ## JSON Structure:
 
 ### `source_data` object when `type` is `mine_block`:
