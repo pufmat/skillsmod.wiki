@@ -28,4 +28,11 @@ The following experience source gives a player 1 experience when stone is mined.
 
 ### `source_data` object when `type` is `mine_block`:
 
-Read more (here)[].
+This experience source uses calculations. Read more about them (here)[].
+
+Allowed conditions:
+- `block`
+- `block_tag`
+
+Allowed parameters:
+- `player_effect`
