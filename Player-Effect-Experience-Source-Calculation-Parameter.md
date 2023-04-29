@@ -10,7 +10,7 @@ The following parameter value is set to the level of the player effect `minecraf
 
 ## JSON Structure:
 
-### `condition_data` object
+### `parameter_data` object
 
 |Property|Description|
 |-|-|
