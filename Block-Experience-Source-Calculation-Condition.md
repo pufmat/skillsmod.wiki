@@ -4,7 +4,7 @@ The following condition is true if the block is `minecraft:stone`.
 
 ```json
 {
-	"item": "minecraft:stone"
+	"block": "minecraft:stone"
 }
 ```
 
