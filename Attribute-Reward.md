@@ -1,3 +1,20 @@
+## Example
+
+The following reward gives a player one more hearth (2 health points).
+
+```json
+{
+	"type": "puffish_skills:attribute",
+	"data": {
+		"attribute": "generic.max_health",
+		"value": 2,
+		"operation": "addition"
+	}
+}
+```
+
+## Json Structure
+
 ### `reward_data` object when `type` is `puffish_skills:attribute`:
 
 |Property|Description|
