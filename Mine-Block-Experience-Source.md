@@ -1,3 +1,5 @@
+Mine Block Experience Source gives experience when player mines a block. This Experience Source uses [Experience Source Calculations](Experience-Source-Calculations).
+
 ## Example
 
 The following experience source gives a player 1 experience when stone is mined.
