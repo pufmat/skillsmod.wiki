@@ -1,8 +1,8 @@
-This experience source give experience when the player eats food.
+This experience source give experience when the player crafts item.
 
 ## JSON Structure:
 
-### `source_data` object when `type` is `eat_food`:
+### `source_data` object when `type` is `craft_item`:
 
 This experience source uses calculations. Read more about them [here](Experience-Source-Calculations).
 
