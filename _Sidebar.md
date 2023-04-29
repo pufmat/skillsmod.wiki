@@ -1,6 +1,8 @@
 Pufferfish's Skills
 * [Home](https://github.com/pufmat/skillsmod/wiki)
 * [Editor](Editor)
+* [Versions](Versions)
+* [License](License)
 
 Configuration
 * Migrate
@@ -32,7 +34,3 @@ Configuration
   * [Kill Entity](Kill-Entity-Experience-Source)
   * [Craft Item](Craft-Item-Experience-Source)
   * [Eat Food](Eat-Food-Experience-Source)
-
-Other
-* [Versions](Versions)
-* [License](License)
