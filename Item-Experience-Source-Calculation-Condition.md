@@ -1,13 +1,10 @@
 ## Example
 
-The following condition creates a variable `is_wooden_sword` which is true if the item is `wooden_sword`.
+The following condition is true if the item is `wooden_sword`.
 
 ```json
-"is_wooden_sword": {
-	"type": "item",
-	"data": {
-		"item": "wooden_sword"
-	}
+{
+	"item": "wooden_sword"
 }
 ```
 
