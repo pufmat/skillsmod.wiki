@@ -54,10 +54,9 @@ An object of `definition` objects, where each key is a definition id.
 |`type`|A string. Defines the type of the reward. By default, there is only one type `puffish_skills:attribute`, but more can be added using the API.|
 |`data`|An `reward_data` element.|
 
-### `reward_data` object when `type` is `puffish_skills:attribute`:
+## Reward types
 
-|Property|Description|
-|-|-|
-|`attribute`|A string. An attribute id.|
-|`value`|An integer. Defines attribute modifier value.|
-|`operation`|An integer. Defines attribute modifier operation.|
+Reward types can be added by addons.
+
+Builtin reward types:
+- [`attribute`](https://github.com/pufmat/skillsmod/wiki/Attribute-Reward)
