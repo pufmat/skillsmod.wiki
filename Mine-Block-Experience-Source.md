@@ -32,7 +32,7 @@ This experience source uses calculations. Read more about them [here](Experience
 
 Allowed conditions:
 - `block` as [Block](Block-Experience-Source-Calculation-Condition)
-- `block_tag` as [Block Tag](Block-Experience-Source-Calculation-Condition)
+- `block_tag` as [Block Tag](Block-Tag-Experience-Source-Calculation-Condition)
 
 Allowed parameters:
 - `player_effect` as [Player Effect](Player-Effect-Experience-Source-Calculation-Parameter)
