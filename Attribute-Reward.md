@@ -21,4 +21,4 @@ The following reward gives a player one more hearth (2 health points).
 |-|-|
 |`attribute`|A string. An attribute id.|
 |`value`|An integer. Defines attribute modifier value.|
-|`operation`|An integer. Defines attribute modifier operation.|
+|`operation`|An integer. Defines attribute modifier operation. Possible values are: `addition`, `multiply_base`, `multiply_total`.|
