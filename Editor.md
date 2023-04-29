@@ -8,4 +8,4 @@ You can find them in the mod's config directory.
 
 This editor is limited only to designing skills placement and layout.
 If you want to add more definitions you need to manually add them to `definitions.json` file before importing to the editor.
-You can read more about it [here](https://github.com/pufmat/skillsmod/wiki/Definitions-Configuration)
+You can read more about how to do this [here](https://github.com/pufmat/skillsmod/wiki/Definitions-Configuration)
