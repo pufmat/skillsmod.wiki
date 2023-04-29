@@ -2,7 +2,7 @@ Experience Source Calculations are used to calculate experience based on various
 
 Experience Source Calculations for example allow creating [Experience Source](Experience-Source) that gives experience when player mines a specific block, or calculate experience based on the health of the killed monster.
 
-There are a few built-in conditions and parameters that are reused across various Experience Sources.
+There are a few built-in conditions and parameters that are reused across various [Experience Source](Experience-Source) that use Experience Source Calculations.
 
 ## Json Structure
 
