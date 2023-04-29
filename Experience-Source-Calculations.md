@@ -1,5 +1,7 @@
 Experience Source Calculations are used to calculate experience based on various conditions and parameters. They use expressions, you can read more about them [here](https://github.com/pufmat/skillsmod/wiki/Expressions).
 
+There are a few built-in Conditions and Parameters that are reused across various Calculations.
+
 ## Json Structure
 
 ### `calculations` object
