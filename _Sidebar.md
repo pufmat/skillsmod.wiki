@@ -19,6 +19,7 @@ Configuration
   * [Experience (`experience.json`)](Experience-Configuration)
 * Rewards
   * [Attribute](Attribute-Reward)
+  * [Command](Command-Reward)
 * [Experience Sources](Experience-Source)
   * [Calculations](Experience-Source-Calculations)
     * Conditions
