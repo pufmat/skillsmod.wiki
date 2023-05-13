@@ -20,6 +20,7 @@ Configuration
 * Rewards
   * [Attribute](Attribute-Reward)
   * [Command](Command-Reward)
+  * [Scoreboard](Scoreboard-Reward)
 * [Experience Sources](Experience-Source)
   * [Calculations](Experience-Source-Calculations)
     * Conditions
