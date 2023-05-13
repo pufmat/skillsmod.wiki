@@ -1,6 +1,6 @@
 ## Example
 
-The following reward gives a diamond for the player.
+The following reward executes a command, in this example gives a diamond for the player.
 
 ```json
 {
