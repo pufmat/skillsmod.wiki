@@ -11,3 +11,4 @@ Resources (configuration, translations, wiki pages) are under the MIT License.
 Contributors:
 - XxZenk0 - Russian translation
 - Cape-City - German translation
+- junshengxie - Chinese translation
