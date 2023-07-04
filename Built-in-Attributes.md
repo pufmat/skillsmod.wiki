@@ -1,6 +1,6 @@
 This mod adds new attributes to allow more configuration options.
 
-Some attributes work differently, instead of providing a value they modify dynamic values by addition or multiplication. They are marked as dynamic in the list below.
+Some attributes work differently, instead of providing a value they modify dynamic values using addition or multiplication. They are marked as dynamic in the list below.
 
 List of built-in attributes:
 * `puffish_skills:player.stamina` - Allows to change hard coded stamina value (default is 4). Stamina determines how much exhaustion player must collect to decrease food/saturation points.
