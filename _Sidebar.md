@@ -4,6 +4,8 @@ Pufferfish's Skills
 * [Versions](Versions)
 * [License](License)
 
+[Built-in Attributes](Built-in Attributes)
+
 Configuration
 * Migrate
   * [To version 1](Migrate-Configuration-To-Version-1)
