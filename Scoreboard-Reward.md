@@ -1,6 +1,6 @@
 ## Example
 
-The following reward sets the score in scoreboard for the player based on how many skills with this reward were unlocked.
+The following reward sets the score in scoreboard for the player based on how many skills were unlocked.
 
 ```json
 {
