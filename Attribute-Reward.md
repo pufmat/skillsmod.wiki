@@ -13,7 +13,7 @@ The following reward gives a player one more hearth (2 health points).
 }
 ```
 
-## Json Structure
+## JSON Structure
 
 ### `reward_data` object when `type` is `puffish_skills:attribute`:
 
