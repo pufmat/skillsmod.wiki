@@ -10,6 +10,7 @@ Configuration
 * Migrate
   * [To version 1](Migrate-Configuration-To-Version-1)
 * [Structure](Configuration-Structure)
+* [Data Packs](Configuration-Data-Packs)
 * [Expressions](Expressions)
 * Specification
   * [Common](Common-Configuration)
