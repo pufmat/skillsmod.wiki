@@ -28,6 +28,7 @@ Configuration
     * Conditions
       * [Item](Item-Experience-Source-Calculation-Condition)
       * [Item Tag](Item-Tag-Experience-Source-Calculation-Condition)
+      * [Item NBT](Item-NBT-Experience-Source-Calculation-Condition)
       * [Block](Block-Experience-Source-Calculation-Condition)
       * [Block Tag](Block-Tag-Experience-Source-Calculation-Condition)
       * [Entity Type](Entity-Type-Experience-Source-Calculation-Condition)
