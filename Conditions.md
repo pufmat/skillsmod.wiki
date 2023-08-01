@@ -17,5 +17,6 @@ Keep in mind that conditions are used under different names by various [Experien
 
 |Property|Description|
 |-|-|
+|`fallback`|A boolean. Defines the fallback value. When set, warning is generated instead of an error when the conditions fails to load.|
 |`type`|A string. Defines the type of the condition.|
 |`data`|An `condition_data` element.|
