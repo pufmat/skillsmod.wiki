@@ -2,7 +2,7 @@ You can play this mod, use in your modpack, create addons, make videos and simil
 
 You are not allowed to redistribute (rehost/reupload) this mod.
 
-The code in under All Rights Reserved. 
+The code is under All Rights Reserved. 
 
 Resources (configuration, translations, wiki pages) are under the MIT License.
 
