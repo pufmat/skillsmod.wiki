@@ -28,7 +28,4 @@ Read more [here](Conditions).
 
 ### `parameter` object
 
-|Property|Description|
-|-|-|
-|`type`|A string. Defines the type of the parameter.|
-|`data`|An `parameter_data` element.|
+Read more [here](Parameters).
