@@ -1,6 +1,6 @@
 ## Example
 
-The following reward gives a player one more hearth (2 health points).
+The following reward gives a player one more hearth (2 health points) for each unlocked skill.
 
 ```json
 {
