@@ -1,6 +1,6 @@
 It is possible to load configuration also from data packs. 
 
-In order to configure mod using data pack create [file structure](wiki/Configuration-Structure) in your data pack.
+In order to configure mod using data pack create [file structure](Configuration-Structure) in your data pack.
 
 ## Example data pack structure
 ```
