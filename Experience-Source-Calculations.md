@@ -24,10 +24,7 @@ An object of `parameter` objects, where each key is a parameter id.
 
 ### `condition` object
 
-|Property|Description|
-|-|-|
-|`type`|A string. Defines the type of the condition.|
-|`data`|An `condition_data` element.|
+Read more [here](Conditions).
 
 ### `parameter` object
 
