@@ -7,4 +7,4 @@ By default, there are following experience sources:
 * [Eat Food](Eat-Food-Experience-Source)
 * [Take Damage](Take-Damage-Experience-Source)
 
-More reward types can be added using an API.
+More experience sources can be added using an API.
