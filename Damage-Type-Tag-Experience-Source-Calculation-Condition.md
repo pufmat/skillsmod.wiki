@@ -4,7 +4,7 @@ The following condition is true if the damage type is projectile damage.
 
 ```json
 {
-	"damage_tag": "#minecraft:is_projectile"
+	"damage_tag": "minecraft:is_projectile"
 }
 ```
 
