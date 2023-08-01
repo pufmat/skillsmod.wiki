@@ -20,7 +20,7 @@
       * [Skills (`skills.json`)](Skills-Configuration)
       * [Connections (`connections.json`)](Connections-Configuration)
       * [Experience (`experience.json`)](Experience-Configuration)
-    * Rewards
+    * [Rewards](Attribute-Rewards)
       * [Attribute](Attribute-Reward)
       * [Command](Command-Reward)
       * [Scoreboard](Scoreboard-Reward)
