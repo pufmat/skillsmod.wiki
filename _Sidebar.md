@@ -37,7 +37,7 @@ Configuration
         * [Entity Type Tag](Entity-Type-Tag-Experience-Source-Calculation-Condition)
         * [Damage Type](Damage-Type-Experience-Source-Calculation-Condition)
         * [Damage Type Tag](Damage-Type-Tag-Experience-Source-Calculation-Condition)
-        * Parameters
+      * Parameters
         * [Player Effect](Player-Effect-Experience-Source-Calculation-Parameter)
     * [Mine Block](Mine-Block-Experience-Source)
     * [Kill Entity](Kill-Entity-Experience-Source)
