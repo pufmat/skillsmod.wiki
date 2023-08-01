@@ -1,4 +1,4 @@
-This config is used to define experience behavior. 
+This config is used to define experience behavior such as how much experience is required to level up or how experience can be gained. 
 
 This is probably the most complex part of configuration.
 
