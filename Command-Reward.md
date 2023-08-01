@@ -1,6 +1,6 @@
 ## Example
 
-The following reward executes a command, in this example it gives a diamond for the player.
+The following reward executes a command, in this example it gives a diamond for the player when a skill is unlocked.
 
 ```json
 {
