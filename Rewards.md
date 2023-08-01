@@ -3,7 +3,7 @@ By default, there are following reward types:
 * [Command](Command-Reward)
 * [Scoreboard](Scoreboard-Reward)
 
-More reward types can be added using an API.
+If you have an idea for a new reward type, you can suggest it. Reward types can also be added using an API.
 
 ## JSON Structure
 
