@@ -2,6 +2,15 @@ Kill Entity Experience Source gives experience when player kills entity.
 
 This [Experience Source](Experience-Source) uses [Experience Source Calculations](Experience-Source-Calculations).
 
+Allowed conditions:
+- `entity` as [Entity](Entity-Experience-Source-Calculation-Condition)
+- `entity_tag` as [Entity Tag](Entity-Tag-Experience-Source-Calculation-Condition)
+- `weapon` as [Item](Item-Experience-Source-Calculation-Condition)
+- `weapon_tag` as [Item Tag](Item-Experience-Source-Calculation-Condition)
+
+Allowed parameters:
+- `player_effect` as [Player Effect](Player-Effect-Experience-Source-Calculation-Parameter)
+
 ## Example
 
 The following experience calculates experience based on both experience dropped by the killed entity, and it's max health. This experience source is also limited to maximum 15 kills during the time of 300 seconds.
@@ -41,15 +50,6 @@ The following experience calculates experience based on both experience dropped 
 |`anti_farming`|An `anti_farming` object.|
 
 This experience source uses calculations. Read more about them [here](Experience-Source-Calculations).
-
-Allowed conditions:
-- `entity` as [Entity](Entity-Experience-Source-Calculation-Condition)
-- `entity_tag` as [Entity Tag](Entity-Tag-Experience-Source-Calculation-Condition)
-- `weapon` as [Item](Item-Experience-Source-Calculation-Condition)
-- `weapon_tag` as [Item Tag](Item-Experience-Source-Calculation-Condition)
-
-Allowed parameters:
-- `player_effect` as [Player Effect](Player-Effect-Experience-Source-Calculation-Parameter)
 
 ### `anti_farming` object:
 
