@@ -1,14 +1,10 @@
-Pufferfish's Skills
-
 * Pufferfish's Skills
   * [Home](https://github.com/pufmat/skillsmod/wiki)
   * [Editor](Editor)
   * [Versions](Versions)
   * [License](License)
-
 * Added content
   * [Built-in Attributes](Built-in-Attributes)
-
 * Configuration
   * Migrate
     * [To version 1](Migrate-Configuration-To-Version-1)
