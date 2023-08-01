@@ -2,21 +2,6 @@ This config is used to define skills and their positions.
 
 It is recommended not to edit this file by hand. Use [editor](https://github.com/pufmat/skillsmod/wiki/Editor) instead.
 
-## JSON structure
-
-### Root object
-
-An object of `skill` objects, where each key is a skill id.
-
-### `skill` object
-
-|Property|Description|
-|-|-|
-|`x`|An integer. Defines the X coordinate of the skill.|
-|`y`|An integer. Defines the Y coordinate of the skill.|
-|`definition`|An string. A definition id from `definitions.json`.|
-|`root`|A optional boolean. Defines if skill is root, which means it is unlocked at the beginning.|
-
 ## Example
 
 ```json
@@ -40,3 +25,18 @@ An object of `skill` objects, where each key is a skill id.
 	}
 }
 ```
+
+## JSON structure
+
+### Root object
+
+An object of `skill` objects, where each key is a skill id.
+
+### `skill` object
+
+|Property|Description|
+|-|-|
+|`x`|An integer. Defines the X coordinate of the skill.|
+|`y`|An integer. Defines the Y coordinate of the skill.|
+|`definition`|An string. A definition id from `definitions.json`.|
+|`root`|A optional boolean. Defines if skill is root, which means it is unlocked at the beginning.|
