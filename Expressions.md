@@ -32,7 +32,7 @@ There are two types of expressions:
     - `fract(x)` - returns the fractional part of a number
     - `mod(x, y)` - modulo
     - `mix(x, y, t)` - returns the linear interpolation between two values
-    - `clamp(x, min, max) - returns a value constrained between two further values
+    - `clamp(x, min, max)` - returns a value constrained between two further values
     - `min(x, y, z, ...)` - returns the smallest of the numbers given as input
     - `max(x, y, z, ...)` - returns the largest of the numbers given as input
 - Logical
