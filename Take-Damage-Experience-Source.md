@@ -23,7 +23,7 @@ The following experience source gives a player experience value equal to 25% of 
 	"data": {
 		"parameters": {
 			"damage": {
-				"type": "damage",
+				"type": "damage"
 			}
 		},
 		"experience": [
