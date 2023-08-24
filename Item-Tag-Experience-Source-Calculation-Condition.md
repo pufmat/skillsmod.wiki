@@ -4,7 +4,7 @@ The following condition is true if the item has tag `axes`.
 
 ```json
 {
-	"item_tag": "minecraft:axes"
+	"tag": "minecraft:axes"
 }
 ```
 
