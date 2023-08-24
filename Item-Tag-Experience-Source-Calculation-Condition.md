@@ -14,4 +14,4 @@ The following condition is true if the item has tag `axes`.
 
 |Property|Description|
 |-|-|
-|`item_tag`|A string. Defines the item tag. The condition is true if item has this tag.|
+|`tag`|A string. Defines the item tag. The condition is true if item has this tag.|
