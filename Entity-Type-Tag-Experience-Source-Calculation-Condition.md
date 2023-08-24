@@ -4,7 +4,7 @@ The following condition is true if the entity has tag `minecraft:skeletons`.
 
 ```json
 {
-	"entity_tag": "minecraft:skeletons"
+	"tag": "minecraft:skeletons"
 }
 ```
 
