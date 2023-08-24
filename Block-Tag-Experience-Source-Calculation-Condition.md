@@ -4,7 +4,7 @@ The following condition is true if the block has tag `minecraft:base_stone_overw
 
 ```json
 {
-	"block_tag": "minecraft:base_stone_overworld"
+	"tag": "minecraft:base_stone_overworld"
 }
 ```
 
