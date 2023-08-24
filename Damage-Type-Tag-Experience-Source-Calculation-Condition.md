@@ -14,4 +14,4 @@ The following condition is true if the damage type is projectile damage.
 
 |Property|Description|
 |-|-|
-|`damage_tag`|A string. Defines the damage type tag. The condition is true if damage has this tag.|
+|`tag`|A string. Defines the damage type tag. The condition is true if damage has this tag.|
