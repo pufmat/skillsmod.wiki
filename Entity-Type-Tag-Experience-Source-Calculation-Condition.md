@@ -14,4 +14,4 @@ The following condition is true if the entity has tag `minecraft:skeletons`.
 
 |Property|Description|
 |-|-|
-|`entity_tag`|A string. Defines the entity tag. The condition is true if entity has this tag.|
+|`tag`|A string. Defines the entity tag. The condition is true if entity has this tag.|
