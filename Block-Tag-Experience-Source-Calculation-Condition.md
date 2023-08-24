@@ -14,4 +14,4 @@ The following condition is true if the block has tag `minecraft:base_stone_overw
 
 |Property|Description|
 |-|-|
-|`block_tag`|A string. Defines the block tag. The condition is true if block has this tag.|
+|`tag`|A string. Defines the block tag. The condition is true if block has this tag.|
