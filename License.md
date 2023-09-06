@@ -12,3 +12,4 @@ Contributors:
 - XxZenk0 - Russian translation
 - Cape-City - German translation
 - junshengxie - Chinese translation
+- Lev - Brazilian translation
